@@ -1,3 +1,4 @@
 # etch-a-sketch
 
-A simple sketch board box layover using HTML, CSS and JS.
+A simple sketch pad changing color's upon hovering 🎨🖌️.
+Made using HTML, CSS and JS 👩‍💻.
