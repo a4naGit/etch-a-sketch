@@ -1,5 +1,5 @@
-const container = document.querySelector('container');
-const btn = document.querySelector('gridSize-btn');
+const container = document.querySelector('#container');
+const btn = document.querySelector('#gridSize-btn');
 
 const CONTAINER_SIZE = 960;
 
